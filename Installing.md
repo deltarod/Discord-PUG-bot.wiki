@@ -1,6 +1,6 @@
 First off you need the latest java version.
 
-Download the latest release [here](https://github.com/deltarod/Discord-PUG-bot/releases/tag/1.1)
+Download the latest release [here](https://github.com/deltarod/Discord-PUG-bot/releases/)
 
 Building instructions:
 Project was built on maven. I have just been using my IDE (Intellij) to compile for me but I am sure the maven wizards will figure it out.
