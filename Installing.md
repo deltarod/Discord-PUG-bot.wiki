@@ -1,6 +1,6 @@
+# Latest Release
 First off you need the latest java version.
 
-# Latest Release
 Download the latest release [here](https://github.com/deltarod/Discord-PUG-bot/releases/)
 
 Extract the Zip and run the provided batch or shell file depending on your system.
