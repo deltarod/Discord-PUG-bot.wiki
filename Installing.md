@@ -17,6 +17,8 @@ Now, the bot is asking for your user ID. Go into your discord settings->appearan
 
 Join a voice channel, or send a message in a text channel, then right click your name and copy id, this id is the unique identifier for your discord account.
 
+To create an invite for a bot, try using [this guide!](https://discordpy.readthedocs.io/en/latest/discord.html)
+
 # Channels
 
 For the pug bot, 1 text channel and 4 voice channels are required. 
